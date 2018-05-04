@@ -3,10 +3,13 @@
 ## 2.8 モジュールをインポートする
 
 import random
+
 for i in range(5):
+
     print(random,randint(1,10))
 
-###　エラーメッセージ
+## エラーメッセージ
+
 ---------------------------------------------------------------------------
 NameError                                 Traceback (most recent call last)
 <ipython-input-3-ac7a2d32d05e> in <module>()
